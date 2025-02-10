@@ -1,0 +1,17 @@
+[project]
+name = "cifar10-ml-dvc"
+version = "0.1.0"
+description = "Classificação com ML e DVC."
+readme = "README.md"
+authors = [
+    { name = "Heliton Martins", email = "helitonmrf@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+cifar = "cifar:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
