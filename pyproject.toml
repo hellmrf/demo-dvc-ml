@@ -16,6 +16,8 @@ dependencies = [
     "pandas>=2.2.3",
     "scikit-learn>=1.6.1",
     "dvc>=3.59.0",
+    "torch>=2.6.0",
+    "sentence-transformers>=3.4.1",
 ]
 
 [dependency-groups]
@@ -27,6 +29,20 @@ dev = [
 
 [project.scripts]
 cifar = "cifar:main"
+sents = "sentences:main"
+
+[tool.uv.sources]
+torch = { index = "pytorch" }
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.pip]
+emit-index-url = true
+
+# BUILD SYSTEM
 
 [build-system]
 requires = ["hatchling"]

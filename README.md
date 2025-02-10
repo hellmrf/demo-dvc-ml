@@ -1,4 +1,4 @@
-# 🏞️ Classificação de Imagens com CIFAR-10 usando Scikit-learn e DVC
+# 🏞️ Classificação de Imagens com CIFAR-10 usando Scikit-learn, TensorFlow e DVC
 
 ## 📌 Descrição
 
@@ -71,3 +71,12 @@ Este projeto demonstra como utilizar **Machine Learning** e **DVC** para resolve
 ## 🖋️ Autor
 
 Desenvolvido por Heliton Martins ([@hellmrf](https://github.com/hellmrf)), entre em contato!
+
+## Outros Datasets Públicos
+
+- [OpenML](https://www.openml.org/search?type=data&sort=runs&status=active)
+- [Kaggle Datasets](https://www.kaggle.com/datasets)
+- [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/index.php)
+- [Google Dataset Search](https://datasetsearch.research.google.com/)
+- [TensorFlow Datasets](https://www.tensorflow.org/datasets?hl=pt-br)
+- [Scikit-learn Datasets](https://scikit-learn.org/stable/datasets/index.html)
