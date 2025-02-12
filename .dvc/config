@@ -1,0 +1,6 @@
+[core]
+    remote = azure
+['remote "azure"']
+    url = azure://dvc-remote/20newsgroup-demo
+    allow_anonymous_login = true
+    account_name = cpblobs

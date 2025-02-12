@@ -72,6 +72,18 @@ uv run train
 
 > Caso `uv sync` não tenha sido executado, `uv run` o executará automaticamente, criando um ambiente virtual e instalando as dependências necessárias em `.venv/`.
 
+## Update DVC remote
+
+Use uma variável de ambiente com a [Connection String](https://learn.microsoft.com/pt-br/azure/storage/common/storage-account-keys-manage?tabs=azure-portal#view-account-access-keys) do Azure Storage para atualizar o remote do DVC:
+```bash
+export AZURE_STORAGE_CONNECTION_STRING='mysecret'
+```
+
+Ou adicione a variável com o `dvc remote modify`:
+```bash
+dvc remote modify --local azure connection_string $AZURE_STORAGE_CONNECTION_STRING
+```
+
 ## 📌 Conclusão
 
 Este projeto demonstra como utilizar **Machine Learning** e **DVC** para resolver um problema real de **classificação de textos**. A utilização do **DVC** permite melhor gerenciamento de experimentos, garantindo **reprodutibilidade** e **versionamento de dados e modelos**.
