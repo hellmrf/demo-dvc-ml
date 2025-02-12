@@ -1,0 +1,10 @@
+md5: 3267a2b9fa808e8aa373ae298cb433a5
+frozen: true
+deps:
+- checksum: '"10877e9-5039d36e7611b"'
+  size: 17332201
+  hash: md5
+  path: http://qwone.com/~jason/20Newsgroups/20news-19997.tar.gz
+outs:
+- hash: md5
+  path: 20news-19997.tar.gz

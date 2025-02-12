@@ -1,0 +1,10 @@
+md5: 06f4da487e53ee58ee3e01ed90974360
+frozen: true
+deps:
+- checksum: '"dfcca4-5039d36e3791b"'
+  size: 14666916
+  hash: md5
+  path: http://qwone.com/~jason/20Newsgroups/20news-18828.tar.gz
+outs:
+- hash: md5
+  path: 20news-18828.tar.gz
