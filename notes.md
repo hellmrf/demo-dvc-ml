@@ -15,3 +15,6 @@ $ dvc import-url "http://qwone.com/~jason/20Newsgroups/20news-bydate.tar.gz" dat
 $ dvc import-url "http://qwone.com/~jason/20Newsgroups/20news-18828.tar.gz" data/raw/20news-18828.tar.gz
 ```
 
+## 8aed0a8: Add data for 20 Newsgroups datasets (`dvc import-url`)
+
+Estou também configurando o Hydra.

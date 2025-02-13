@@ -1,0 +1,4 @@
+name: bydate
+url: http://qwone.com/~jason/20Newsgroups/20news-bydate.tar.gz
+filename: data/raw/20news-bydate.tar.gz
+output: data/20news

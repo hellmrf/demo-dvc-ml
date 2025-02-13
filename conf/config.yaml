@@ -1,0 +1,4 @@
+
+defaults:
+  - datasource: filtered  # filtred, full, bydate
+

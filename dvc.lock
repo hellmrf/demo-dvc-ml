@@ -1,0 +1,34 @@
+schema: '2.0'
+stages:
+  test:
+    cmd: echo Hello World data/raw/20news-19997.tar.gz
+    params:
+      params.yaml:
+        datasource:
+          url: http://qwone.com/~jason/20Newsgroups/20news-19997.tar.gz
+          filename: data/raw/20news-19997.tar.gz
+          outs:
+          - data/20news/20_newsgroups
+  extract:
+    cmd: uv run src/load-data.py data/raw/20news-18828.tar.gz --yes
+    deps:
+    - path: data/raw/20news-18828.tar.gz
+      hash: md5
+      md5: ed94957ee54863606ef4e13d84025230
+      size: 14666916
+    - path: src/load-data.py
+      hash: md5
+      md5: 242570b1f797b2fadc7334cefc7e10fd
+      size: 2668
+    params:
+      params.yaml:
+        datasource:
+          url: http://qwone.com/~jason/20Newsgroups/20news-18828.tar.gz
+          filename: data/raw/20news-18828.tar.gz
+          output: data/20news/20news-18828
+    outs:
+    - path: data/20news/20news-18828
+      hash: md5
+      md5: 83728ef60594dbcd4e591449e349004b.dir
+      size: 33911634
+      nfiles: 18828
