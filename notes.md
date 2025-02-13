@@ -8,9 +8,10 @@ Aqui vou relatando o que fiz ao longo do projeto.
 Como já configurei o remote, vou importar as URLs mas ainda sem baixar.
 
 ```bash
-$ dvc import-url --no-download "http://qwone.com/~jason/20Newsgroups/20news-19997.tar.gz" data/raw/20news-19997.tar.gz
+$ dvc import-url "http://qwone.com/~jason/20Newsgroups/20news-19997.tar.gz" data/raw/20news-19997.tar.gz
 
-$ dvc import-url --no-download "http://qwone.com/~jason/20Newsgroups/20news-bydate.tar.gz" data/raw/20news-bydate.tar.gz
+$ dvc import-url "http://qwone.com/~jason/20Newsgroups/20news-bydate.tar.gz" data/raw/20news-bydate.tar.gz
 
-$ dvc import-url --no-download "http://qwone.com/~jason/20Newsgroups/20news-18828.tar.gz" data/raw/20news-18828.tar.gz
+$ dvc import-url "http://qwone.com/~jason/20Newsgroups/20news-18828.tar.gz" data/raw/20news-18828.tar.gz
 ```
+

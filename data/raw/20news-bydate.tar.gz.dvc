@@ -1,4 +1,4 @@
-md5: cd27481dcc64effa259d96931ee88b5a
+md5: 600b2414b0a931a49ae2c456bbe5b7af
 frozen: true
 deps:
 - checksum: '"dcb515-5039d36e1757b"'
@@ -8,3 +8,5 @@ deps:
 outs:
 - hash: md5
   path: 20news-bydate.tar.gz
+  md5: d6e9e45cb8cb77ec5276dfa6dfc14318
+  size: 14464277

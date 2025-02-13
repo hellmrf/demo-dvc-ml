@@ -1,4 +1,4 @@
-md5: 06f4da487e53ee58ee3e01ed90974360
+md5: 8db7ad873a037f2c0bde3b0c90561975
 frozen: true
 deps:
 - checksum: '"dfcca4-5039d36e3791b"'
@@ -8,3 +8,5 @@ deps:
 outs:
 - hash: md5
   path: 20news-18828.tar.gz
+  md5: ed94957ee54863606ef4e13d84025230
+  size: 14666916
