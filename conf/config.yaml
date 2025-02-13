@@ -1,4 +1,4 @@
-
 defaults:
+  - globals
   - datasource: filtered  # filtred, full, bydate
-
+  - _self_

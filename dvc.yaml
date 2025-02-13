@@ -23,3 +23,8 @@ stages:
           cache: true
           persist: true
           desc: "Extracted data"
+
+  test:
+    cmd: echo random_seed:${random_seed}
+    params:
+      - random_seed

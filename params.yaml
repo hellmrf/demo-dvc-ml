@@ -1,5 +1,6 @@
+random_seed: 42
 datasource:
-  name: full
-  url: http://qwone.com/~jason/20Newsgroups/20news-19997.tar.gz
-  filename: data/raw/20news-19997.tar.gz
-  output: data/20news/20_newsgroups
+  name: filtered
+  url: http://qwone.com/~jason/20Newsgroups/20news-18828.tar.gz
+  filename: data/raw/20news-18828.tar.gz
+  output: data/20news/20news-18828
