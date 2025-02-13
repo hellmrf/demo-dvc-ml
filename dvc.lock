@@ -10,25 +10,26 @@ stages:
           outs:
           - data/20news/20_newsgroups
   extract:
-    cmd: uv run src/load-data.py data/raw/20news-18828.tar.gz --yes
+    cmd: uv run src/unpack-data.py data/raw/20news-19997.tar.gz --yes
     deps:
-    - path: data/raw/20news-18828.tar.gz
+    - path: data/raw/20news-19997.tar.gz
       hash: md5
-      md5: ed94957ee54863606ef4e13d84025230
-      size: 14666916
-    - path: src/load-data.py
+      md5: 36baeea1b2b4865fbab029f664da173e
+      size: 17332201
+    - path: src/unpack-data.py
       hash: md5
       md5: 242570b1f797b2fadc7334cefc7e10fd
       size: 2668
     params:
       params.yaml:
         datasource:
-          url: http://qwone.com/~jason/20Newsgroups/20news-18828.tar.gz
-          filename: data/raw/20news-18828.tar.gz
-          output: data/20news/20news-18828
+          name: full
+          url: http://qwone.com/~jason/20Newsgroups/20news-19997.tar.gz
+          filename: data/raw/20news-19997.tar.gz
+          output: data/20news/20_newsgroups
     outs:
-    - path: data/20news/20news-18828
+    - path: data/20news/20_newsgroups
       hash: md5
-      md5: 83728ef60594dbcd4e591449e349004b.dir
-      size: 33911634
-      nfiles: 18828
+      md5: 04c44fd98e43d5268a1e3bdb67835d2f.dir
+      size: 46132928
+      nfiles: 19997

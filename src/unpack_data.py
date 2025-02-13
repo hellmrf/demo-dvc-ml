@@ -47,7 +47,8 @@ def main(src: Path, dest: Path = DEFAULT_OUTPUT_FOLDER, *, yes: bool = False) ->
     if filename.suffix == ".dvc":
         msg = "\n".join(
             [
-                f"File {filename} is a DVC file. Use one of the following commands to download the actual data:\n",
+                f"File {filename} is a DVC file.",
+                "Use one of the following commands to download the actual data:\n",
                 f"    $  dvc update {filename}",
                 f"    $  dvc pull {filename}",
             ]

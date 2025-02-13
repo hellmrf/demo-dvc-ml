@@ -1,22 +1,22 @@
 stages:
-  download:
-    cmd: uv run dvc import-url ${datasource.url} ${datasource.filename}
-    params:
-      - datasource
-    deps:
-      - ${datasource.url}
-    outs:
-      - ${datasource.filename}:
-          cache: false
-          persist: true
-          desc: "Downloaded data"
+  #download:
+  #  cmd: uv run dvc import-url ${datasource.url} ${datasource.filename}
+  #  params:
+  #    - datasource
+  #  deps:
+  #    - ${datasource.url}
+  #  outs:
+  #    - ${datasource.filename}:
+  #        cache: false
+  #        persist: true
+  #        desc: "Downloaded data"
 
   extract:
-    cmd: uv run src/unpack-data.py ${datasource.filename} --yes
+    cmd: uv run src/unpack_data.py ${datasource.filename} --yes
     params:
       - datasource
     deps:
-      - src/unpack-data.py
+      - src/unpack_data.py
       - ${datasource.filename}
     outs:
       - ${datasource.output}:
